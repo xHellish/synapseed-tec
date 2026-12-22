@@ -987,8 +987,8 @@ pytest --cov=app                 # tests con cobertura
 ## 4.3 Configuracion inicial
 
 ```bash
-git clone https://github.com/xHellish/synapseed.git
-cd synapseed
+git clone https://github.com/xHellish/synapseed-tec.git
+cd synapseed-tec
 
 # Copiar plantilla de variables de entorno
 cp .env.example .env

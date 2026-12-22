@@ -123,7 +123,7 @@ def create_app() -> FastAPI:
         contact={
             "name": "SynapSeed Team",
             "email": "synapseed@tec.ac.cr",
-            "url": "https://github.com/xHellish/synapseed",
+            "url": "https://github.com/xHellish/synapseed-tec",
         },
         license_info={"name": "Proprietary"},
     )

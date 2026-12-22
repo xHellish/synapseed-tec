@@ -887,8 +887,8 @@ User journeys en scope:
 Prerrequisitos: Docker 24+ y Compose v2, Git, API key de OpenRouter, API key de Google AI Studio, proyecto Supabase.
 
 ```bash
-git clone https://github.com/xHellish/synapseed.git
-cd synapseed
+git clone https://github.com/xHellish/synapseed-tec.git
+cd synapseed-tec
 cp .env.example .env     # editar con valores reales
 docker compose up -d --build
 docker compose logs -f backend worker

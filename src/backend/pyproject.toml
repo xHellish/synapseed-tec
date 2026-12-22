@@ -94,8 +94,8 @@ prod = [
 ]
 
 [project.urls]
-Repository = "https://github.com/xHellish/synapseed"
-Documentation = "https://github.com/xHellish/synapseed/tree/main/Docs"
+Repository = "https://github.com/xHellish/synapseed-tec"
+Documentation = "https://github.com/xHellish/synapseed-tec/tree/main/Docs"
 
 # ============================================
 # Configuración de herramientas
